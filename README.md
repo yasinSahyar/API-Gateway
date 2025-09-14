@@ -11,12 +11,13 @@ http://localhost:3008/weather?q=Helsinki
 
 
 
-3️⃣ Config Files Contents
+# 3️⃣ Config Files Contents
+🔹 .env
 🔹 .env.example
 
 
 
-# Create a .env file and add your OpenWeatherMap API key.
+# Create a .env file and add OpenWeatherMap API key.
 
  Run in development mode:
 
@@ -37,6 +38,8 @@ http://localhost:3008/weather?q=Helsinki
 
  http://localhost:3008/weather?q=Helsinki
   → OpenWeatherMap
+
+
 
 # Screenshots
 ![Proje Logosu](test/test001.png)
